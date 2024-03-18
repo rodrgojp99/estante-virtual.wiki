@@ -1,1 +1,5 @@
-apresentação
+# Equipe
+
+* Luis Fernando 
+* Rodrigo Patrício
+
