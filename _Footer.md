@@ -1,5 +1,5 @@
 # Equipe
 
-* Luis Fernando 
-* Rodrigo Patrício
+## * Luis Fernando 
+## * Rodrigo Patrício
 
